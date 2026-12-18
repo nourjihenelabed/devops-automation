@@ -1,0 +1,9 @@
+.git
+.env
+.env.*
+.venv
+venv
+**/__pycache__
+frontend
+# Generated datasets, checkpoints and model files (several GB)
+backend/training/data
