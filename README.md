@@ -66,7 +66,3 @@ cd backend && uvicorn app.main:app --reload
 ```
 
 Then open http://localhost:8000/docs. Credentials (e.g. `GROQ_API_KEY`, Jenkins URL and token) go in a `.env` file at the repository root. This file is never committed.
-
-## Origins
-
-PipeGuard started as a team project at ESPRIT with Mohamed Amine Baccari, Mohamed Dhia Shiri, Mohamed Khalil Oueslati and spooky224. This repository is where I continue developing the idea.
