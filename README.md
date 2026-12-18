@@ -1,4 +1,4 @@
-# PipeGuard — Intelligent Multi-Agent System for Autonomous DevOps
+# PipelineGuard — Intelligent Multi-Agent System for Autonomous DevOps
 
 > AI agents that investigate failed CI/CD pipelines, find the root cause, and propose a fix, with the engineer in control.
 
@@ -10,7 +10,7 @@ When a CI/CD pipeline fails, an engineer has to stop what they're doing. They re
 
 ## The idea
 
-PipeGuard is a multi-agent system that does this investigation automatically. When a build fails, a team of specialised LLM agents works through the incident the way an experienced engineer would:
+PipelineGuard is a multi-agent system that does this investigation automatically. When a build fails, a team of specialised LLM agents works through the incident the way an experienced engineer would:
 
 1. **Monitoring agent.** Collects the evidence for the failed build: console log, failing stage, test results and system metrics. It then reports *what* failed.
 2. **Diagnosis agent.** Reasons over that evidence to find *why* it failed: the root cause, the responsible file or change, and whether a similar incident happened before.
